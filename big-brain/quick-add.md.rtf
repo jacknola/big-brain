@@ -1,0 +1,150 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2867
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 HelveticaNeue-Bold;\f1\fnil\fcharset0 Georgia;\f2\fnil\fcharset0 Menlo-Regular;
+\f3\fnil\fcharset0 Georgia-Bold;}
+{\colortbl;\red255\green255\blue255;\red27\green27\blue27;\red255\green255\blue255;\red111\green90\blue30;
+\red247\green247\blue247;\red20\green0\blue196;\red181\green0\blue19;\red13\green100\blue1;}
+{\*\expandedcolortbl;;\cssrgb\c14118\c14118\c14118;\cssrgb\c100000\c100000\c100000;\cssrgb\c51373\c42353\c15686;
+\cssrgb\c97647\c97647\c97647;\cssrgb\c10980\c0\c81176;\cssrgb\c76863\c10196\c8627;\cssrgb\c0\c45490\c0;}
+{\*\listtable{\list\listtemplateid1\listhybrid{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{decimal\}}{\leveltext\leveltemplateid1\'01\'00;}{\levelnumbers\'01;}\fi-360\li720\lin720 }{\listname ;}\listid1}}
+{\*\listoverridetable{\listoverride\listid1\listoverridecount0\ls1}}
+\margl1440\margr1440\vieww11520\viewh13580\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\b\fs40 \cf2 \cb3 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 QuickAdd AI Assistant Explained\
+\pard\pardeftab720\partightenfactor0
+
+\f1\b0 \cf2 QuickAdd is a plugin in Obsidian made to automate the addition of notes, content in notes and application of templates in your vault. The plugin can also run macros, which are chains of QuickAdd commands, executed one after the other. Recently, Christian added an AI Assistant which added the function of prompting AI for an output from within one of these macros. Additionally, you can customise the prompt templates that you use, and contain them in a folder in your vault so that they can be referenced repeatedly by your macros.\
+By using this flexibility, and even chaining together prompts, the possibilities for using AI to augment and improve your own thinking are very wide. Christian demonstrated an MoC generator, book summarizer and YouTube video summarizer, which I will cover now in the following paragraphs, but I have already used created my own outline generation system, and created a macro that turns university content into flashcards for revision. Christian also has more examples of use cases on his\'a0{\field{\*\fldinst{HYPERLINK "https://bagerbach.com/blog/obsidian-ai"}}{\fldrslt \ul blog post}}\'a0on the plugin\'92s update.\
+\pard\pardeftab720\partightenfactor0
+
+\f0\b \cf2 Dev\'92s Tip I \'97 Few-Shot Prompting\
+\pard\pardeftab720\partightenfactor0
+
+\f1\b0 \cf2 The concept of few-shot prompting is that you provide the AI with examples of correctly generated responses, so as to better inform the output that is provided. This is especially useful with QuickAdd\'92s AI Assistant, because all the prompts are stored as templates in a folder, giving you more flexibility with creating a longer prompts that are more specific to what you want generated. In the same way, 0-shot prompting and 1-shot prompting are when you provide the AI with no examples or 1 example to work with. The most effective choice would be to pick a few examples of the best possible responses and include these in the prompt, hence the tip being \'91few-shot prompting\'92.\
+\pard\pardeftab720\partightenfactor0
+
+\f0\b \cf2 Use Case I \'97 Map of Content Generator\
+\pard\pardeftab720\partightenfactor0
+
+\f1\b0 \cf2 Using DataviewJS, Christian can generate a set of links to all the notes that link to a note that he specifies. In his AI MoC generator, the prompt asks Christian to specify a note, which he does, and then goes about creating the list of linked notes, and turning these linked notes to a series of coherent paragraphs about the topic. The linked notes are scattered throughout the paragraphs and can be read like normal text. The purpose behind this function is to give some context to related topics, which can better inform or inspire your own knowledge and ideas.\
+Christian noted that the essence of the QuickAdd plugin is to be a tool that does its job automating tasks in your vault when you need, but stays out of the way for you to focus on the tasks that require a large amount of human input. He also specifies that this use case is only really relevant if you plan to use the generated MoC. The key here is to focus on efficiency at all times, so that you don\'92t find that you are creating unnecessary tasks and prompts that don\'92t inform your work in any way.\
+\pard\pardeftab720\partightenfactor0
+
+\f0\b \cf2 Dev\'92s Tip II \'97 Build an Intellectual Sparring Partner\
+\pard\pardeftab720\partightenfactor0
+
+\f1\b0 \cf2 You can make the AI prompts as simple or as complex as you understand. There is a potential to extract a lot of value from a very simple prompt. Christian demonstrated one that gave feedback, suggestions and alternative perspectives on a given input. The prompt was very simple, but the responses hugely informative, inspiring additions that would have given more depth and interest to a piece of writing. Related to an \'91intellectual sparring partner\'92, this made sure that you were still writing your own original content, but harnessing the depth and insight of AI at the same time.\
+\pard\pardeftab720\partightenfactor0
+
+\f0\b \cf2 Use Case II \'97 Book Summarizer\
+\pard\pardeftab720\partightenfactor0
+
+\f1\b0 \cf2 Christian uses the software Readwise, which is a service that aggregates all the highlights of content that you might have taken on various different platforms. This could include Kindle, a read-it-later tool such as Instapaper, or even interesting Twitter threads. Christian developed a script that allows for the highlights of a specific piece of content to be scraped from his own Readwise account. Since the introduction of AI Assistant however, he can take the workflow a little further.\
+Christian now retrieves his highlights using the same script, but now feeds them into an AI prompt that generates a concise summary of the main points of the piece from the highlights. This is placed at the top of the content note, allowing for original thoughts to be added underneath the summary. Being a believer of reading to take action on what\'92s been learned, Christian also added a section to the macro that again feeds the highlights to the AI, but this time outputs a list of actionable steps that have been inspired by the highlights from the content. Because the highlights are from Christian\'92s own Readwise account, these steps are a customised procedure that can be taken to implement the advice from the book, making the summaries even more valuable.\
+It\'92s also worth noting that you can add annotations to your highlights in many circumstances in the apps that Readwise aggregates its content from. Briefly discussed in the conference, I see potential in creating a prompt that recognises any statement preceded by \'91Note:\'92 as the thoughts and opinions of the one doing the highlighting, and incorporates these thoughts accordingly into the generated summary.\
+\pard\pardeftab720\partightenfactor0
+
+\f0\b \cf2 Dev\'92s Tip III \'97 Alter System Prompt Settings\
+\pard\pardeftab720\partightenfactor0
+
+\f1\b0 \cf2 You can change the default behaviour of the AI in the default system prompt dialogue in the QuickAdd AI Assistant settings. At the moment it\'92s set to format its outputs in Obsidian markdown syntax, using $LaTeX$ for the formatting of equations and symbols. You can play with these to create the output you desire, but a more interesting setting is the \'91temperature\'92 of the AI. Varying the temperature of the AI changes its creativity, with 0 being the lowest and 1 being the highest creativity setting. What this does in reality is alter the randomness of the next word that the AI generates, but it serves to increase something similar to creativity in the generated answer, allowing you to gain more or less abstract responses to your prompts in relation to what you desire from the model.\
+\pard\pardeftab720\partightenfactor0
+
+\f0\b \cf2 Use Case III \'97 YouTube Video Summarizer\
+\pard\pardeftab720\partightenfactor0
+
+\f1\b0 \cf2 Created by Christian just a few hours prior to the conference, this macro summarizes YouTube videos in a similar way to the book summarizer, except with a longer and more complicated DataviewJS script that calls to a website to access the transcript of the video that you provide a link to. Because of the token limit enforced on prompts this is only useful with shorter videos or models that support larger contexts, such as GPT-4, but hopefully this technology will become more readily available in the near future so we can all create summaries of our favourite YouTubers\'92 videos. This video summarizer uses the same prompt as the book summarizer for creating a concise roundup of the main points conveyed. This is the same with the actionable steps generation section.\
+\pard\pardeftab720\partightenfactor0
+
+\f0\b \cf2 Dev\'92s Tip IV \'97 Use AI Assistant as You Would Lego Blocks\
+\pard\pardeftab720\partightenfactor0
+
+\f1\b0 \cf2 Illustrated well by both summarizer examples, the same prompt template can be referenced in different macros to produce customised outputs. Christian likens this to Lego blocks, which you can customise individually, but where the most flexibility and functionality comes when you combine them with other Lego blocks. This implies that you should be able to build a bank of high quality prompts performing common functions, and chain them together to build customised workflows for specific use cases when required. Like I explained earlier, it\'92s this flexibility that sets apart QuickAdd AI Assistant from pretty much any other AI capabilities in other Obsidian plugins and indeed in many other PKM applications in general.\
+\
+\
+\
+We can summarize the insight to build good RAG into five.\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\partightenfactor0
+\ls1\ilvl0\cf2 \cb3 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	1	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 HybridSearch: Semantic + BM25\cb1 \
+\ls1\ilvl0\cb3 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	2	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 The importance to select the good embedding model\cb1 \
+\ls1\ilvl0\cb3 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	3	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 It is better to use 20 amount of chunk than less amount\cb1 \
+\ls1\ilvl0\cb3 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	4	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Add the contextual chunk to the front side of the original chunk\cb1 \
+\ls1\ilvl0\cb3 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	5	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Use reranker. Retrieve 150 chunks and rerank, select 20 chunks.\cb1 \
+\pard\pardeftab720\partightenfactor0
+\cf2 \cb3 \strokec2 Most of these techniques are already supported by AutoRAG. By using the example YAML file below, you can experiment with all the techniques and choose the best one.\
+\pard\pardeftab720\partightenfactor0
+
+\f2\fs28 \cf4 \cb5 \strokec4 node_lines:\cf2 \cb1 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+\cf2 \cb5   \cf6 \strokec6 -\cf2 \strokec2  \cf4 \strokec4 node_line_name:\cf2 \strokec2  \cf7 \strokec7 retrieve_node_line\cf2 \cb1 \strokec2 \
+\cb5     \cf4 \strokec4 nodes:\cf2 \cb1 \strokec2 \
+\cb5       \cf6 \strokec6 -\cf2 \strokec2  \cf4 \strokec4 node_type:\cf2 \strokec2  \cf7 \strokec7 retrieval\cf2 \cb1 \strokec2 \
+\cb5         \cf4 \strokec4 strategy:\cf2 \cb1 \strokec2 \
+\cb5           \cf4 \strokec4 metrics:\cf2 \strokec2  [ \cf7 \strokec7 retrieval_ndcg\cf2 \strokec2 , \cf7 \strokec7 retrieval_mrr\cf2 \strokec2 , \cf7 \strokec7 retrieval_map\cf2 \strokec2 , \cf7 \strokec7 retrieval_recall\cf2 \strokec2 ] \cf8 \strokec8 # Four metrics that Anthropic used to compare embedding models.\cf2 \cb1 \strokec2 \
+\cb5         \cf4 \strokec4 top_k:\cf2 \strokec2  \cf6 \strokec6 150\cf2 \strokec2  \cf8 \strokec8 # Retrieve 150 documents from retrieval\cf2 \cb1 \strokec2 \
+\cb5         \cf4 \strokec4 modules:\cf2 \cb1 \strokec2 \
+\cb5           \cf6 \strokec6 -\cf2 \strokec2  \cf4 \strokec4 module_type:\cf2 \strokec2  \cf7 \strokec7 bm25\cf2 \cb1 \strokec2 \
+\cb5           \cf6 \strokec6 -\cf2 \strokec2  \cf4 \strokec4 module_type:\cf2 \strokec2  \cf7 \strokec7 vectordb\cf2 \cb1 \strokec2 \
+\cb5             \cf4 \strokec4 embedding_model:\cf2 \strokec2  [ \cf7 \strokec7 openai_embed_3_large\cf2 \strokec2 , \cf7 \strokec7 upstage\cf2 \strokec2 , \cf7 \strokec7 cohere\cf2 \strokec2 , \cf7 \strokec7 huggingface_bge_m3\cf2 \strokec2  ] \cf8 \strokec8 # Compare embedding models\cf2 \cb1 \strokec2 \
+\cb5           \cf6 \strokec6 -\cf2 \strokec2  \cf4 \strokec4 module_type:\cf2 \strokec2  \cf7 \strokec7 hybrid_rrf\cf2 \strokec2  \cf8 \strokec8 # Hybrid Retrieval\cf2 \cb1 \strokec2 \
+\cb5           \cf6 \strokec6 -\cf2 \strokec2  \cf4 \strokec4 module_type:\cf2 \strokec2  \cf7 \strokec7 hybrid_cc\cf2 \strokec2  \cf8 \strokec8 # Hybrid Retrieval\cf2 \cb1 \strokec2 \
+\cb5             \cf4 \strokec4 normalize_method:\cf2 \strokec2  [ \cf7 \strokec7 mm\cf2 \strokec2 , \cf7 \strokec7 tmm\cf2 \strokec2 , \cf7 \strokec7 z\cf2 \strokec2 , \cf7 \strokec7 dbsf\cf2 \strokec2  ]\cb1 \
+\cb5       \cf6 \strokec6 -\cf2 \strokec2  \cf4 \strokec4 node_type:\cf2 \strokec2  \cf7 \strokec7 passage_reranker\cf2 \cb1 \strokec2 \
+\cb5         \cf4 \strokec4 strategy:\cf2 \cb1 \strokec2 \
+\cb5           \cf4 \strokec4 metrics:\cf2 \strokec2  [ \cf7 \strokec7 retrieval_ndcg\cf2 \strokec2 , \cf7 \strokec7 retrieval_mrr\cf2 \strokec2 , \cf7 \strokec7 retrieval_map\cf2 \strokec2 , \cf7 \strokec7 retrieval_recall\cf2 \strokec2 ]\cb1 \
+\cb5         \cf4 \strokec4 top_k:\cf2 \strokec2  \cf6 \strokec6 20\cf2 \strokec2  \cf8 \strokec8 # Use 20 chunks\cf2 \cb1 \strokec2 \
+\cb5         \cf4 \strokec4 modules:\cf2 \cb1 \strokec2 \
+\cb5           \cf6 \strokec6 -\cf2 \strokec2  \cf4 \strokec4 module_type:\cf2 \strokec2  \cf7 \strokec7 pass_reranker\cf2 \cb1 \strokec2 \
+\cb5           \cf6 \strokec6 -\cf2 \strokec2  \cf4 \strokec4 module_type:\cf2 \strokec2  \cf7 \strokec7 tart\cf2 \cb1 \strokec2 \
+\cb5           \cf6 \strokec6 -\cf2 \strokec2  \cf4 \strokec4 module_type:\cf2 \strokec2  \cf7 \strokec7 upr\cf2 \cb1 \strokec2 \
+\cb5           \cf6 \strokec6 -\cf2 \strokec2  \cf4 \strokec4 module_type:\cf2 \strokec2  \cf7 \strokec7 cohere_reranker\cf2 \cb1 \strokec2 \
+\cb5           \cf6 \strokec6 -\cf2 \strokec2  \cf4 \strokec4 module_type:\cf2 \strokec2  \cf7 \strokec7 koreranker\cf2 \cb1 \strokec2 \
+\cb5           \cf6 \strokec6 -\cf2 \strokec2  \cf4 \strokec4 module_type:\cf2 \strokec2  \cf7 \strokec7 flag_embedding_reranker\cf2 \cb1 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+
+\f1\fs40 \cf2 \cb3 \strokec2 The YAML file above includes all four key points:\
+1.\'a0
+\f3\b \cf2 \cb3 \strokec2 Number of Chunks (top_n)
+\f1\b0 \cf2 \cb3 \strokec2 : Having 20 chunks worked best, rather than too few. You can easily change top_k (same as top_n) in the YAML file.\
+2.\'a0
+\f3\b \cf2 \cb3 \strokec2 Reranker
+\f1\b0 \cf2 \cb3 \strokec2 : Retrieve 150 documents, then rerank (k=20). Simply change the retrieval top_k to 150 and the Reranker\'92s top_k to 20 in the YAML file.\
+3.\'a0
+\f3\b \cf2 \cb3 \strokec2 Importance of Choosing the Embedding Model
+\f1\b0 \cf2 \cb3 \strokec2 : You can compare the performance of many embedding models at once. \uc0\u8658  Refer to the\'a0{\field{\*\fldinst{HYPERLINK "https://medium.com/@autorag/making-benchmark-of-different-embedding-models-1c327a0dae1f"}}{\fldrslt \cf2 \cb3 \ul \ulc2 \strokec2 Embedding Model Benchmark Blog}}!\
+4.\'a0
+\f3\b \cf2 \cb3 \strokec2 HybridSearch - Semantic + BM25
+\f1\b0 \cf2 \cb3 \strokec2 : This is where AutoRAG has put a lot of effort! In addition to the commonly used RRF method, we also use the CC method. Furthermore, it automatically selects the best option from 100 hyperparameters. The CC method offers four different normalization techniques. You can experiment with all of this using a single YAML file and choose the best one. Isn\'92t it simple?\
+\pard\pardeftab720\partightenfactor0
+
+\f0\b\fs48 \cf2 \cb3 \strokec2 Chunking method\
+\pard\pardeftab720\partightenfactor0
+
+\f1\b0\fs40 \cf2 \cb3 \strokec2 Below is the newly added chunk YAML file from\'a0{\field{\*\fldinst{HYPERLINK "https://github.com/Marker-Inc-Korea/AutoRAG"}}{\fldrslt \cf2 \cb3 \ul \ulc2 \strokec2 AutoRAG}}\'a0version 0.3.\
+\pard\pardeftab720\partightenfactor0
+
+\f2\fs28 \cf4 \cb5 \strokec4 modules:\cf2 \cb1 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+\cf2 \cb5   \cf6 \strokec6 -\cf2 \strokec2  \cf4 \strokec4 module_type:\cf2 \strokec2  \cf7 \strokec7 llama_index_chunk\cf2 \cb1 \strokec2 \
+\cb5     \cf4 \strokec4 chunk_method:\cf2 \strokec2  [ \cf7 \strokec7 Token\cf2 \strokec2 , \cf7 \strokec7 Sentence\cf2 \strokec2  ]\cb1 \
+\cb5     \cf4 \strokec4 chunk_size:\cf2 \strokec2  [ \cf6 \strokec6 1024\cf2 \strokec2 , \cf6 \strokec6 512\cf2 \strokec2  ]\cb1 \
+\cb5     \cf4 \strokec4 chunk_overlap:\cf2 \strokec2  \cf6 \strokec6 24\cf2 \cb1 \strokec2 \
+\cb5     \cf4 \strokec4 add_file_name:\cf2 \strokec2  \cf7 \strokec7 en\cf2 \strokec2  \cf8 \strokec8 # Add filename to chunk\cf2 \cb1 \strokec2 \
+\cb5   \cf6 \strokec6 -\cf2 \strokec2  \cf4 \strokec4 module_type:\cf2 \strokec2  \cf7 \strokec7 llama_index_chunk\cf2 \cb1 \strokec2 \
+\cb5     \cf4 \strokec4 chunk_method:\cf2 \strokec2  [ \cf7 \strokec7 SentenceWindow\cf2 \strokec2  ]\cb1 \
+\cb5     \cf4 \strokec4 window_size:\cf2 \strokec2  \cf6 \strokec6 3\cf2 \cb1 \strokec2 \
+\cb5     \cf4 \strokec4 add_file_name:\cf2 \strokec2  \cf7 \strokec7 en\cf2 \strokec2  \cf8 \strokec8 # Add filename to chunk\cf2 \cb1 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+
+\f1\fs40 \cf2 \cb3 \strokec2 While experimenting with three chunking methods, there\'92s an option called add_file_name, which adds the file name to the chunk.\
+This can be seen as a technique from Anthropic\'92s blog, where additional information is inserted at the beginning of the chunk.\
+\
+\
+}

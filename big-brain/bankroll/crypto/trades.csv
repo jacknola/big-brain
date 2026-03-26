@@ -1,0 +1,7 @@
+trade_id,date,action,asset,ticker,qty,price,value,fees,category,thesis,notes
+1,2026-03-21,BUY,Bitcoin,BTC,0.002970,70722,210.00,0,core,Digital gold + institutional ETF demand floor,Initial position - 30% allocation
+2,2026-03-21,BUY,Ethereum,ETH,0.06579,2128,140.00,0,core,RWA settlement layer + Prague upgrade + ETH/BTC mean reversion,Initial position - 20% allocation
+3,2026-03-21,BUY,Solana,SOL,0.7868,88.95,70.00,0,core,Consumer crypto winner + Firedancer 1M TPS + AI-crypto apps,Initial position - 10% allocation
+4,2026-03-21,BUY,Chainlink,LINK,11.615,9.04,105.00,0,satellite,90% oracle share + CCIP bank standard + infra-plays-last lag,Initial position - 15% allocation
+5,2026-03-21,BUY,Sui,SUI,TBD,TBD,70.00,0,satellite,Move lang L1 + stable TVL through crash + gaming/consumer,Initial position - 10% allocation
+6,2026-03-21,BUY,Fetch.ai,FET,TBD,TBD,35.00,0,satellite,AI-crypto flagship + ASI Alliance + real deployment in logistics,Initial position - 5% allocation

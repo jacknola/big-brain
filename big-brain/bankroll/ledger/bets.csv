@@ -1,0 +1,9 @@
+bet_id,date,player,team,opponent,stat_type,line,direction,model_prob,implied_prob,edge,kelly_pct,bet_amount,tier,dvp_grade,result,actual_stat,pnl,bankroll_after,notes
+1,2026-03-21,Kevin Durant,HOU,MIA,points,26.5,OVER,0.63,0.536,0.094,0.051,5.10,A+,exploitable,W,27,+4.25,104.25,MIA missing Wiggins+Jaquez; DvP PF rank 27. Passed MJ for 5th all-time scoring.
+2,2026-03-21,Jalen Johnson,ATL,GSW,points,22.5,OVER,0.62,0.536,0.084,0.046,4.60,A,neutral+,VOID,DNP,0.00,104.25,DNP — left shoulder injury. Bet voided.
+3,2026-03-21,Devin Booker,PHX,MIL,points,27.5,OVER,0.61,0.530,0.080,0.043,4.30,A,soft,L,14,-4.30,99.95,4-17 FG. Giannis OUT but MIL defense held. Brutal miss.
+4,2026-03-21,Luka Doncic,LAL,ORL,points,32.5,OVER,0.62,0.552,0.068,0.038,3.80,B+,tough-adjusted,W,33,+2.97,102.92,33pts 12-30 FG. Just cleared by 0.5. Got tech #16.
+5,2026-03-21,Tyler Herro,MIA,HOU,points,20.5,OVER,0.58,0.515,0.065,0.033,3.30,B+,tough-adjusted,W,25,+3.11,106.03,25pts vs tough HOU D. Usage spike thesis confirmed.
+6,2026-03-21,Evan Mobley,CLE,NOP,points,20.5,OVER,0.57,0.509,0.061,0.031,3.10,B+,soft,W,26,+2.98,109.01,26pts. NOP soft matchup paid off.
+7,2026-03-21,Amen Thompson,HOU,MIA,rebounds,7.5,OVER,0.65,0.586,0.064,0.038,3.80,B+,exploitable,W,18,+2.60,111.61,18 reb monster game. Buzzer-beater tip-in for the win.
+8,2026-03-21,James Harden,CLE,NOP,assists,8.5,OVER,0.49,0.422,0.068,0.032,2.00,B,soft,W,9,+2.20,113.81,9 ast. CSV had wrong team (NOP→CLE). Harden led CLE rally.
