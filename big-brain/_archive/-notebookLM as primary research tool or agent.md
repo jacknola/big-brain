@@ -1,0 +1,6 @@
+-  perplexity? How can I use to supercharge efficiency?
+- Vault architecture 
+- DCA strategy, dividend etfs?
+- Give budget strategy based on paycheck totals for last 10 weeks
+- plus side hustle averages
+- 

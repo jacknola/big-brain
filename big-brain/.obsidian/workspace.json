@@ -1,0 +1,368 @@
+{
+  "main": {
+    "id": "5324373015726ba8",
+    "type": "split",
+    "children": [
+      {
+        "id": "4509724f8bf84da7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e7a7b303c61786dc",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "reports/dvp-dashboard.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "dvp-dashboard"
+            }
+          },
+          {
+            "id": "4c8b30fb178827d0",
+            "type": "leaf",
+            "state": {
+              "type": "smart-context-release-notes-view",
+              "state": {},
+              "icon": "file-text",
+              "title": "Release Notes"
+            }
+          },
+          {
+            "id": "03f34299a970738b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Tasks Plugin - Review and check your Statuses 2026-03-26 03-17-17.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Tasks Plugin - Review and check your Statuses 2026-03-26 03-17-17"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ed31a70af3d09584",
+    "type": "split",
+    "children": [
+      {
+        "id": "1ecd770df19804fb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2649be1e6ccbcf14",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "1db554b5fa6334c4",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "~/big-brain/p",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ee7b3217fcf79f5d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "b9e46a5cd9d26685",
+            "type": "leaf",
+            "state": {
+              "type": "recent-files",
+              "state": {},
+              "icon": "clock",
+              "title": "Recent Files"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "e0ebd24f00b10cce",
+    "type": "split",
+    "children": [
+      {
+        "id": "94ed92a58aa87ef9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "902808ba4ef9dbbc",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "reports/dvp-dashboard.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for dvp-dashboard"
+            }
+          },
+          {
+            "id": "6192534ee3a55bbf",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "71acbaa4ac0e6cd6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "add8b703a598f442",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "4a6211c69726b703",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "skills/obsidian-cli.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of obsidian-cli"
+            }
+          },
+          {
+            "id": "d014a3c7b28bbdd3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "5215e9a0f483364f",
+            "type": "leaf",
+            "state": {
+              "type": "vault-terminal",
+              "state": {},
+              "icon": "bot",
+              "title": "Claude"
+            }
+          },
+          {
+            "id": "da2a9560b362ec01",
+            "type": "leaf",
+            "state": {
+              "type": "smart-connections-view",
+              "state": {},
+              "icon": "smart-connections",
+              "title": "Connections"
+            }
+          },
+          {
+            "id": "19b6ec43ef0257bc",
+            "type": "leaf",
+            "state": {
+              "type": "gemini-agent-view",
+              "state": {},
+              "icon": "sparkles",
+              "title": "Agent Mode"
+            }
+          },
+          {
+            "id": "0be79429c66b8dba",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "02392de13bba4907",
+            "type": "leaf",
+            "state": {
+              "type": "mk-path-view",
+              "state": {},
+              "icon": "layout-grid",
+              "title": "Navigator"
+            }
+          }
+        ],
+        "currentTab": 10
+      }
+    ],
+    "direction": "horizontal",
+    "width": 370.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "edit-history:Open edit history": false,
+      "templater-obsidian:Templater": false,
+      "homepage:Open homepage": false,
+      "obsidian-leaflet-plugin:Open Leaflet Map": false,
+      "obsidian42-brat:BRAT": false,
+      "claude-sidebar:New Claude Tab": false,
+      "copilot:Open Copilot Chat": false,
+      "obsidian-git:Open Git source control": false,
+      "smart-connections:Smart Connections: Open connections view": false,
+      "smart-connections:Smart Lookup: Open lookup view": false,
+      "smart-connections:Smart Connections: Open random connection": false,
+      "gemini-scribe:Gemini Scribe: Agent Mode": false,
+      "khoj:Khoj": false
+    }
+  },
+  "active": "03f34299a970738b",
+  "lastOpenFiles": [
+    "reports/dvp-dashboard.md",
+    "Tasks Plugin - Review and check your Statuses 2026-03-26 03-17-17.md",
+    "copilot/copilot-conversations/NBA_Predictions_Charlotte_Sacramento@20260324_180403.md",
+    "Tags/#copilot-conversation",
+    "copilot/copilot-conversations",
+    "Untitled 1.md",
+    "skills/obsidian-cli.md",
+    "python-news.md",
+    "2026-03-23.md",
+    "2026-03-20.md",
+    "Untitled.md",
+    "HANDOFF.md",
+    "BRAT-log.md.edtz",
+    "BRAT-log.md",
+    "-notebookLM as primary research tool or agent.md",
+    "Cowork.md",
+    "gemini-scribe/AGENTS.md",
+    "picnic-bets-final/picnic_bets/live/__pycache__/redistribution.cpython-314.pyc",
+    "picnic-bets-final/picnic_bets/live/__pycache__/game_state.cpython-314.pyc",
+    "picnic-bets-final/picnic_bets/live/__pycache__/__init__.cpython-314.pyc",
+    "picnic-bets-final/picnic_bets/live/__pycache__",
+    "picnic-bets-final/tests/unit/__pycache__/test_live_redistribution.cpython-314-pytest-9.0.2.pyc",
+    "picnic-bets-final/picnic_bets.egg-info/top_level.txt",
+    "picnic-bets-final/picnic_bets.egg-info/requires.txt",
+    "gemini-scribe/Prompts/example-expert.md",
+    "_archive/BRAT-log.md",
+    "_archive/Cowork.md",
+    "_archive/python-news.md",
+    "_archive/-notebookLM as primary research tool or agent.md",
+    "infrastructure/Cowork Architecture Reference.md",
+    "research/Python 3.14 Performance Revolution.md",
+    "research/NotebookLM as Research Agent.md",
+    "_archive/obsidian-cli-stub.md",
+    "_archive/Untitled 1.md",
+    "_archive/Untitled.md",
+    "_archive/2026-03-23.md",
+    "claude-global/image-cache/374919ae-1563-404a-a2d3-762ae84e9756/1.png",
+    "claude-global/image-cache/15b343a3-927e-40cb-a005-b749869b3142/4.png",
+    "IMG_3341.jpeg",
+    "Untitled.canvas",
+    "claude-global/plugins/marketplaces/claude-plugins-official/plugins/claude-md-management/revise-claude-md-example.png",
+    "claude-global/plugins/marketplaces/claude-plugins-official/plugins/claude-md-management/claude-md-improver-example.png",
+    "claude-global/plugins/marketplaces/claude-plugins-official/plugins/claude-code-setup/automation-recommender-example.png"
+  ]
+}

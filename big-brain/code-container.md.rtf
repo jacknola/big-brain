@@ -1,0 +1,48 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2867
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 # Summary: Code Container (container)\
+**Source:** [Stop Babysitting Claude Code](https://medium.com/gitconnected?source=post_page---publication_nav-5517fd7b58a6-fcd515381751---------------------------------------)\
+**Author:** kevinMEH\
+**Date:** March 4, 2026\
+\
+## 1. The Problem: "Digital Babysitting"\
+AI coding assistants (Claude Code, etc.) frequently interrupt workflows to ask for permission before executing commands or modifying files. \
+* **The Dilemma:** Constantly clicking "Sure" wastes time, but granting unrestricted access to a local machine is a security risk (the "Russian Roulette" of hard disks).\
+\
+## 2. The Solution: Code Container\
+An ultra-lightweight Docker-based environment that allows AI harnesses to run with **full permissions** and **no interruptions** while keeping the host system isolated.\
+\
+### Key Features\
+* **Speed:** 300ms\'961s startup/resume time.\
+* **Isolation:** Projects are mounted into a container; any "nuking" of files stays inside the container.\
+* **Persistence:** Installed packages and shell history persist per project container.\
+* **Portability:** Harness configurations (`~/.claude`, etc.) and Git/SSH keys are shared across containers for a seamless experience.\
+\
+## 3. How It Works\
+The tool is a shell script and a Dockerfile that automates the following:\
+1. Creates a container named `container-\{project-name\}-\{path-hash\}`.\
+2. Mounts the local project directory to `/root/\{project-name\}`.\
+3. Mounts global config files (SSH, Git, AI harness settings) as read-only or shared volumes.\
+4. Drops the user into a bash shell ready for agent execution.\
+\
+## 4. Technical Setup & Usage\
+**Installation:**\
+`npm install -g code-container`\
+\
+**Initialization:**\
+`container init` (copies configs)\
+`container build` (builds the Docker image)\
+\
+**Daily Workflow:**\
+`cd /path/to/project`\
+`container`\
+\
+## 5. Extensibility\
+* **Customization:** Users can edit `~/.code-container/Dockerfile` to add tools like GCC, Go, or Rust.\
+* **Mounts:** Additional host directories can be added via `~/.code-container/MOUNTS.txt`.\
+* **Repository:** [kevinMEH/code-container on GitHub](https://github.com/kevinMEH/code-container)}

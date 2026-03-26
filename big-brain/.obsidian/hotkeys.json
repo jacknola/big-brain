@@ -1,0 +1,18 @@
+{
+  "persistent-graph:run-graph-simulation": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "Q"
+    }
+  ],
+  "claude-sidebar:open-claude": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "C"
+    }
+  ]
+}
