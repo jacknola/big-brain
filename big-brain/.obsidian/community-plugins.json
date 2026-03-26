@@ -11,8 +11,6 @@
   "url-into-selection",
   "make-md",
   "easy-typing-obsidian",
-  "obsidian42-brat",
-  "claude-sidebar",
   "copilot",
   "mcp-tools",
   "obsidian-git",
@@ -28,5 +26,7 @@
   "github-sync",
   "extended-graph",
   "open-plugin-settings",
-  "obsidian-excalidraw-plugin"
+  "obsidian-excalidraw-plugin",
+  "table-extended",
+  "katmer-code"
 ]

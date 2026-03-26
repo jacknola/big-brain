@@ -17,13 +17,21 @@ This is Jack Curran's Obsidian vault and Claude's self-improving second brain.
 Use the Obsidian CLI for vault operations whenever possible:
 
 ```bash
-obsidian vault list              # list registered vaults
-obsidian vault info              # current vault info
-obsidian note search "query"     # full-text search
-obsidian note list               # list notes
-obsidian note read "Note Title"  # read a note
-obsidian daily                   # open today's daily note
+obsidian vaults                              # list registered vaults
+obsidian vault                               # current vault info
+obsidian search query="keyword" limit=10     # full-text search
+obsidian files path="folder"                 # list files in folder
+obsidian read path="folder/note.md"          # read a note by path
+obsidian create path="folder/note.md" content="..." # create a note
+obsidian append path="folder/note.md" content="..." # append to note
+obsidian move path="old.md" newpath="new.md" # rename/move
+obsidian delete path="folder/note.md"        # move to trash
+obsidian daily:read                          # read today's daily note
+obsidian daily:append content="..."          # append to daily note
+obsidian eval code="<js>"                    # run JS inside Obsidian
 ```
+
+Note: `file=<name>` resolves by wikilink name; `path=<path>` is exact (e.g. `predictions/2026-03-26.md`).
 
 ## Full Vault Autonomy
 

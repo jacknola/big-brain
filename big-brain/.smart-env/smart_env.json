@@ -71,6 +71,6 @@
     "results_limit": 20
   },
   "embedding_models": {
-    "default_model_key": "transformers#1774417549314"
+    "default_model_key": "transformers#1774514943202"
   }
 }
