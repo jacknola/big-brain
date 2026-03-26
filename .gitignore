@@ -205,3 +205,9 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Secrets & large files — never commit
+big-brain/client_secret_*.json
+big-brain/.obsidian/plugins/copilot/data.json
+big-brain/python-3.14.3-macos11.pkg
+*.pkg
